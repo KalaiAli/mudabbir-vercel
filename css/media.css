@@ -1,0 +1,49 @@
+/* 
+/* responsive */
+@media (max-width: 768px) {
+  .middle-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: fixed;
+    right: -100%; /* hide */
+    top: 0;
+    width: 260px;
+    height: 100vh;
+    transition: 0.3s;
+    z-index: 1000;
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: sticky;
+    .quick-actions-title {
+      display: none;
+    }
+    /*      right: -100%;   */
+    top: 0;
+    width: 65px;
+    height: 100vh;
+    transition: 0.3s;
+    z-index: 1000;
+     overflow-x: hidden;
+  }
+
+  .cards-row {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .topbar .top-left {
+    display: none;
+  }
+  .topbar {
+    justify-content: center;
+  }
+}
